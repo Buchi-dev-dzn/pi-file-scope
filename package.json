@@ -1,0 +1,44 @@
+{
+  "name": "pi-file-scope",
+  "version": "0.1.0",
+  "description": "Pi extension: opt-in, session-local, per-path read-only/read-write grants for the built-in read/write/edit tools; every other AI tool call is blocked while ON.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Buchi-dev-dzn",
+  "homepage": "https://github.com/Buchi-dev-dzn/pi-file-scope#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Buchi-dev-dzn/pi-file-scope.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Buchi-dev-dzn/pi-file-scope/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "file-scope",
+    "permissions",
+    "guardrail"
+  ],
+  "files": [
+    "index.ts",
+    "src/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test test/policy.test.ts test/extension.test.ts",
+    "smoke": "node test/smoke-rpc.mjs",
+    "check": "npm test && npm run smoke"
+  }
+}
